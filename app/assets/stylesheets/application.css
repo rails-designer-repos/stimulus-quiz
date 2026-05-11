@@ -8,3 +8,88 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+article {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+fieldset {
+  margin-block-end: 1rem;
+  padding: 1rem;
+  background: oklch(100% 0 0);
+  border: 1px solid oklch(92% 0 250);
+  border-radius: .5rem;
+}
+
+legend {
+  font-weight: 600;
+  color: oklch(21% 0 250);
+}
+
+div {
+  display: grid;
+  gap: .5rem;
+}
+
+label {
+  display: flex;
+  gap: .5rem;
+  padding: .5rem;
+  cursor: pointer;
+  border: 1px solid oklch(92% 0 250);
+  border-radius: .25rem;
+  align-items: center;
+  transition: background .15s, border-color .15s;
+
+  &:hover { border-color: oklch(60% .15 250); }
+
+  &:has(input:checked) {
+    background: oklch(97% .03 250);
+    border-color: oklch(60% .15 250);
+  }
+
+  input { margin: 0; }
+
+  span { font-size: .875rem; }
+}
+
+output {
+  display: block;
+  margin-block-end: 1rem;
+  font-size: .875rem;
+  color: oklch(55% 0 250);
+}
+
+button {
+  padding: .75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: .375rem;
+  background: oklch(60% .15 250);
+  color: oklch(100% 0 0);
+
+  &:hover:not(:disabled) { background: oklch(50% .15 250); }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: .5;
+  }
+}
+
+output:has(div) {
+  padding: 1rem;
+  background: oklch(98% 0 0);
+  border-radius: .5rem;
+  text-align: center;
+
+  div:first-child {
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+
+  div:last-child { color: oklch(55% 0 250); }
+}

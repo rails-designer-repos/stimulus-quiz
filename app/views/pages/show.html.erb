@@ -1,1 +1,9 @@
+<%= content_for :title, "Quiz" %>
 
+<article data-controller="quiz"
+         data-quiz-questions-endpoint-value="<%= quizzes_path %>"
+         data-quiz-answers-endpoint-value="<%= quizzes_path %>"
+>
+  <output data-quiz-target="results"></output>
+  <button type="button" data-quiz-target="submit" data-action="quiz#submit" disabled>Submit Quiz</button>
+</article>
